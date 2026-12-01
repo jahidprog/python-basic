@@ -18,17 +18,32 @@ Just **code, mistakes, debugging & progress.** 🚀
 ```text
 python-basic/
 │
-├── basics/           # Python fundamentals
-├── data-structures/  # Lists, tuples, sets, dictionaries...
-├── functions/        # Functions & reusable logic
-├── oop/              # Object-Oriented Programming
-├── problems/         # Coding & problem-solving practice
-├── experiments/      # Random experiments & testing
-└── projects/         # Small Python projects
+├── basics/           # Python syntax and core concepts
+├── data-structures/  # Lists, tuples, sets, dictionaries, and more
+├── functions/        # Functions, decorators, and generators
+├── oop/              # Object-oriented programming
+├── problems/         # Coding challenges and practice
+├── numpy/            # Numerical computing exercises
+├── pandas/           # DataFrames, cleaning, analysis, and preparation
+├── matplotlib/       # Charts, plots, and visualization projects
+├── seaborn/          # Statistical data visualization
+├── ML/               # Machine learning notebooks and datasets
+├── sql/              # SQL queries, analytics, and database practice
+├── web/              # Web development exercises
+├── web_scraping/     # Scraping practice
+├── projects/         # Small applications and projects
+└── app.py            # Local browser interface for exploring Python files
 ```
 
-> The structure will probably change as I learn.
-> That's part of the process. 😌
+### A good place to start
+
+1. Work through `basics/`, then `data-structures/` and `functions/`.
+2. Explore `numpy/` and `pandas/` for data work.
+3. Browse `matplotlib/`, `seaborn/`, and `ML/` for visualization and machine learning practice.
+4. Use `sql/` for query and analytics exercises.
+5. Run `python3 app.py` to browse the lessons in a local interface.
+
+The folders are organized by topic, so you can jump to the area you are currently studying.
 
 ---
 
