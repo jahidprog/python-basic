@@ -49,10 +49,6 @@ The folders are organized by topic, so you can jump to the area you are currentl
 
 Alongside algorithm practice, `ML/` contains end-to-end analysis notebooks and their datasets:
 
-### SmartCart customer clustering
-
-`ML/SmartCart_clustering_system.ipynb` explores customer segmentation with a K-means workflow. It covers missing-value handling, feature engineering, outlier review, scaling, visualizations, and choosing a cluster count with the elbow method and silhouette score. The cluster summaries compare spending, income, household structure, purchase channels, and campaign response. The supporting customer data is in `ML/smartcart_customers.csv`, and `ML/SmartCart Clustering System.pdf` contains the project report.
-
 ### Ecommerce Shopper Profiling Pipeline
 
 `ML/mini_projects/Ecommerce Shopper Profiling Pipeline/ecommerce_shopper_profiling_pipeline.ipynb` is a mini project that applies a customer profiling and clustering workflow to ecommerce shopper data. It includes preprocessing, feature engineering, exploratory analysis, cluster selection, and interpretation of shopper segments. Its source data is `ecommerce_customers.csv` in the same folder.
