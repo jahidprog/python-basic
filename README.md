@@ -45,6 +45,28 @@ python-basic/
 
 The folders are organized by topic, so you can jump to the area you are currently studying.
 
+## 🤖 Machine learning projects
+
+Alongside algorithm practice, `ML/` contains end-to-end analysis notebooks and their datasets:
+
+### SmartCart customer clustering
+
+`ML/SmartCart_clustering_system.ipynb` explores customer segmentation with a K-means workflow. It covers missing-value handling, feature engineering, outlier review, scaling, visualizations, and choosing a cluster count with the elbow method and silhouette score. The cluster summaries compare spending, income, household structure, purchase channels, and campaign response. The supporting customer data is in `ML/smartcart_customers.csv`, and `ML/SmartCart Clustering System.pdf` contains the project report.
+
+### Ecommerce Shopper Profiling Pipeline
+
+`ML/mini_projects/Ecommerce Shopper Profiling Pipeline/ecommerce_shopper_profiling_pipeline.ipynb` is a mini project that applies a customer profiling and clustering workflow to ecommerce shopper data. It includes preprocessing, feature engineering, exploratory analysis, cluster selection, and interpretation of shopper segments. Its source data is `ecommerce_customers.csv` in the same folder.
+
+### Other ML practice
+
+The rest of `ML/` includes clustering and anomaly-detection notebooks, supervised-learning exercises, scratch implementations, and datasets. See [`ML/supervised_learning/README.md`](ML/supervised_learning/README.md) for a guide to that section.
+
+To explore a notebook, install Jupyter and the libraries it imports (commonly pandas, NumPy, scikit-learn, and matplotlib), then open it with Jupyter Notebook or JupyterLab from the repository root:
+
+```bash
+jupyter notebook
+```
+
 ---
 
 ## ⚡ What I'm learning
