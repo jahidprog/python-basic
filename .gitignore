@@ -10,3 +10,6 @@
 
 # Anaconda generated files
 anaconda_projects/
+
+# Dataset files
+*.csv
